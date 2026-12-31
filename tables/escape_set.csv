@@ -1,0 +1,13 @@
+mutation,fab_escape,cell_entry,nucleotide_changes,events,subtypes,countries
+208D,2.561,0.192,1,7,RSV-B,"Chile, France, Spain"
+209E,2.368,0.322,1,6,RSV-A,"Ireland, Spain, Switzerland"
+68I,2.469,-0.245,1,4,RSV-B,"Spain, USA"
+201T,2.036,0.258,1,4,"RSV-A, RSV-B","South Africa, Spain"
+201E,2.514,0.152,1,2,RSV-A,USA
+208T,2.178,0.107,1,2,RSV-B,"Chile, Spain"
+209N,2.963,1.271,1,0,,
+208V,2.677,0.163,2,0,,
+210T,2.448,0.41,2,0,,
+209D,2.365,-0.074,2,0,,
+208M,2.31,0.147,2,0,,
+68V,2.234,-0.128,2,0,,
